@@ -15,7 +15,8 @@ function App() {
     <div id="App">
       <div className="container">
         <p className="welcome-text">Welcome to my humble little corner of the internet!</p>
-        <button className="enter-button" onClick={() => navigate("/Game") }>ENTER NOW</button>
+        <button className="enter-button" onClick={() => navigate("/Games") }>Play my games</button>
+        <button className="blog-button" onClick={() => navigate("/Blogs") }>Read the Blog</button>
       </div>
     </div>
   );
